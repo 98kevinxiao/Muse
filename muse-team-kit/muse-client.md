@@ -97,7 +97,7 @@ elif [ "$COUNT" -eq 1 ]; then
   fi
 else
   mkdir -p "$HOME/workspace"
-  git clone https://github.com/he1pu/muse-team-kit.git "$HOME/workspace/muse-team-kit"
+  git clone https://github.com/98kevinxiao/Muse.git "$HOME/workspace/muse-team-kit"
   REPO="$HOME/workspace/muse-team-kit"
 fi
 

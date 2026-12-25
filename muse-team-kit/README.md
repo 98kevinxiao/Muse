@@ -26,7 +26,7 @@
 不管你是**第一次安装、增装模块、检查升级、查看/修改配置、启停服务、排障还是卸载**，只需要复制下面这句发给 AI——它会先做**纯只读环境与版本盘点**（绝不先改文件或重启进程），再给你展示当前状态和下一步行动菜单；如果你顺手附带了具体要求，它也会直接按对应项帮你办好。
 
 ```text
-优先阅读本地 ~/workspace/muse-team-kit/start.md（若本地尚无该文件，直接阅读 https://raw.githubusercontent.com/he1pu/muse-team-kit/main/start.md）。请先按其中的步骤 1 做纯只读环境、已装模块与版本盘点（不要先拉代码、装依赖、跑测试或重启进程），再给我展示当前状态与下一步行动菜单；若我已顺带说明具体操作则按对应项处理。
+优先阅读本地 ~/workspace/muse-team-kit/start.md（若本地尚无该文件，直接阅读 https://raw.githubusercontent.com/98kevinxiao/Muse/main/muse-team-kit/start.md）。请先按其中的步骤 1 做纯只读环境、已装模块与版本盘点（不要先拉代码、装依赖、跑测试或重启进程），再给我展示当前状态与下一步行动菜单；若我已顺带说明具体操作则按对应项处理。
 ```
 
 > **兼容提示**：即使本地还没克隆仓库，或者本地还是没有 `start.md` / `update.md` 的旧版 v1/v2.x，AI 也会自动回退读取 GitHub 上最新的 `start.md` 完成盘点与平滑升级。
@@ -37,19 +37,19 @@
 * **只组 Telegram 多 AI 群**：不需要拉整个仓库，直接复制下面这句把单文件地址发给 AI（若已手动上传了 [agent-deploy.md](./agent-deploy.md)，直接让它按文件内容执行即可）：
 
   ```text
-  阅读 https://raw.githubusercontent.com/he1pu/muse-team-kit/main/agent-deploy.md 并按照文件内容执行任务
+  阅读 https://raw.githubusercontent.com/98kevinxiao/Muse/main/muse-team-kit/agent-deploy.md 并按照文件内容执行任务
   ```
 
 * **只给 Muse 沙盒装自动审批**（只需 `muse-core/` + `MuseAutoApprove/`）：
 
   ```text
-  把 https://github.com/he1pu/muse-team-kit.git 拉到 ~/workspace/muse-team-kit，然后按里面的 muse-auto-approve.md 执行任务。
+  把 https://github.com/98kevinxiao/Muse.git 拉到 ~/workspace/muse-team-kit，然后按里面的 muse-auto-approve.md 执行任务。
   ```
 
 * **装无浏览器聊天与设置客户端**（只需 `muse-core/` + `MuseClient/`，或和自动审批装在一起共用登录态）：
 
   ```text
-  把 https://github.com/he1pu/muse-team-kit.git 拉到 ~/workspace/muse-team-kit，然后按里面的 muse-client.md 完成安装与登录验证。
+  把 https://github.com/98kevinxiao/Muse.git 拉到 ~/workspace/muse-team-kit，然后按里面的 muse-client.md 完成安装与登录验证。
   ```
 
 * **老用户升级 / 日常更新**（先只读检查远端与旧版目录，已是最新直接结束不打扰；有新版本再按 `update.md` 升级）：
