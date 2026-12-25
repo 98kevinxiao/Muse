@@ -43,13 +43,13 @@
 * **只给 Muse 沙盒装自动审批**（只需 `muse-core/` + `MuseAutoApprove/`）：
 
   ```text
-  把 https://github.com/98kevinxiao/Muse.git 拉到 ~/workspace/muse-team-kit，然后按里面的 muse-auto-approve.md 执行任务。
+  把 https://github.com/98kevinxiao/Muse.git 拉到 ~/workspace/Muse，然后按里面 muse-team-kit/muse-auto-approve.md 执行任务。
   ```
 
 * **装无浏览器聊天与设置客户端**（只需 `muse-core/` + `MuseClient/`，或和自动审批装在一起共用登录态）：
 
   ```text
-  把 https://github.com/98kevinxiao/Muse.git 拉到 ~/workspace/muse-team-kit，然后按里面的 muse-client.md 完成安装与登录验证。
+  把 https://github.com/98kevinxiao/Muse.git 拉到 ~/workspace/Muse，然后按里面 muse-team-kit/muse-client.md 完成安装与登录验证。
   ```
 
 * **老用户升级 / 日常更新**（先只读检查远端与旧版目录，已是最新直接结束不打扰；有新版本再按 `update.md` 升级）：

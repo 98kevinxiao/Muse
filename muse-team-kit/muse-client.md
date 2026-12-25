@@ -98,7 +98,7 @@ elif [ "$COUNT" -eq 1 ]; then
 else
   mkdir -p "$HOME/workspace"
   git clone https://github.com/98kevinxiao/Muse.git "$HOME/workspace/muse-team-kit"
-  REPO="$HOME/workspace/muse-team-kit"
+  REPO="$HOME/workspace/Claude/muse-team-kit"
 fi
 
 # 3) 安装 muse-core 公共依赖并运行离线自测

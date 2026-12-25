@@ -178,7 +178,7 @@ elif [ "$COUNT" -eq 1 ]; then
 else
   mkdir -p "$HOME/workspace"
   git clone https://github.com/98kevinxiao/Muse.git "$HOME/workspace/muse-team-kit"
-  REPO="$HOME/workspace/muse-team-kit"
+  REPO="$HOME/workspace/Claude/muse-team-kit"
 fi
 
 cd "$REPO"
@@ -547,7 +547,7 @@ if [ -z "$REPO" ] && [ -f /etc/systemd/system/muse-auto-approve.service ]; then
   [ "$(basename "$REPO")" = "MuseAutoApprove" ] && [ -f "$REPO/muse-daemon.cjs" ] && REPO="$(dirname "$REPO")"
 fi
 if [ -z "$REPO" ] && [ -f "$HOME/workspace/muse-team-kit/MuseAutoApprove/muse-daemon.cjs" ]; then
-  REPO="$HOME/workspace/muse-team-kit"
+  REPO="$HOME/workspace/Claude/muse-team-kit"
 fi
 if [ -z "$REPO" ]; then
   FIRST_DAEMON="$(find "$HOME" -maxdepth 4 \( -name node_modules -o -name .git \) -prune -o -path '*/MuseAutoApprove/muse-daemon.cjs' -print 2>/dev/null | head -n1)"
